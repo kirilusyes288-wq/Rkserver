@@ -1,0 +1,1 @@
+{"name":"rk-server","version":"1.0.0","main":"server.js","scripts":{"start":"node server.js"},"dependencies":{"ws":"^8.18.0","google-auth-library":"^9.14.0"}}
